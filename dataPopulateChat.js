@@ -7,7 +7,7 @@ const successfulRequests = new Counter('successful_requests');
 const failedRequests = new Counter('failed_requests');
 
 const URL = 'https://qasocial.netomi.com/v1/webhook';
-const BOT_REFERENCE_ID = 'f7d130e7-f5c7-46ac-badf-fb1787f2d8c8';
+const BOT_REFERENCE_ID = 'a21d4252-7396-4784-81f0-1d0bb4bba8e7';
 const USER_ID = 'b93e7906-14fa-4799-b1ec-dd6bc7c3a7fc';
 
 const HEADERS = {
