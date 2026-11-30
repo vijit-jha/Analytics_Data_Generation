@@ -6,8 +6,8 @@ import { scenario } from 'k6/execution';
 const successfulRequests = new Counter('successful_requests');
 const failedRequests = new Counter('failed_requests');
 
-const URL = 'https://social-qa.netomi.com/v1/webhook';
-const BOT_REFERENCE_ID = 'a21d4252-7396-4784-81f0-1d0bb4bba8e7';
+const URL = 'https://qasocial.netomi.com/v1/webhook';
+const BOT_REFERENCE_ID = 'f7d130e7-f5c7-46ac-badf-fb1787f2d8c8';
 const USER_ID = 'a6018160-6e33-11f1-99a5-cfdaee32bd44';
 
 const HEADERS = {
