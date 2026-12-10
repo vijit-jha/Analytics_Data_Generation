@@ -1,0 +1,156 @@
+{
+  "testSummary": {
+    "totalApis": 13,
+    "totalDashboardLoads": 4921,
+    "successfulDashboardLoads": 4417,
+    "failedDashboardLoads": 501,
+    "totalRequests": 63934,
+    "totalSuccesses": 60342,
+    "totalFailures": 3592
+  },
+  "individualApiResults": [
+    {
+      "api": "top-failing-tools",
+      "totalRequests": 4918,
+      "successfulRequests": 4658,
+      "failedRequests": 260,
+      "avgResponseTimeMs": 3231.92,
+      "minResponseTimeMs": 0,
+      "maxResponseTimeMs": 60009.35,
+      "p95ResponseTimeMs": 7750.61,
+      "p99ResponseTimeMs": 0
+    },
+    {
+      "api": "playbook-count",
+      "totalRequests": 4918,
+      "successfulRequests": 4660,
+      "failedRequests": 258,
+      "avgResponseTimeMs": 3303.18,
+      "minResponseTimeMs": 243.85,
+      "maxResponseTimeMs": 60009.09,
+      "p95ResponseTimeMs": 7786.66,
+      "p99ResponseTimeMs": 0
+    },
+    {
+      "api": "top-action-distribution",
+      "totalRequests": 4918,
+      "successfulRequests": 4655,
+      "failedRequests": 263,
+      "avgResponseTimeMs": 3278.66,
+      "minResponseTimeMs": 244.81,
+      "maxResponseTimeMs": 60009.25,
+      "p95ResponseTimeMs": 7830.77,
+      "p99ResponseTimeMs": 0
+    },
+    {
+      "api": "historical-deflection-distribution_v2",
+      "totalRequests": 4918,
+      "successfulRequests": 4661,
+      "failedRequests": 257,
+      "avgResponseTimeMs": 3258.17,
+      "minResponseTimeMs": 244.07,
+      "maxResponseTimeMs": 60009.32,
+      "p95ResponseTimeMs": 7694.04,
+      "p99ResponseTimeMs": 0
+    },
+    {
+      "api": "deflection-details_v2",
+      "totalRequests": 4918,
+      "successfulRequests": 4655,
+      "failedRequests": 263,
+      "avgResponseTimeMs": 3300.34,
+      "minResponseTimeMs": 242.18,
+      "maxResponseTimeMs": 60009.06,
+      "p95ResponseTimeMs": 7893.22,
+      "p99ResponseTimeMs": 0
+    },
+    {
+      "api": "conversation-theme-distribution",
+      "totalRequests": 4918,
+      "successfulRequests": 4654,
+      "failedRequests": 264,
+      "avgResponseTimeMs": 3315.29,
+      "minResponseTimeMs": 243.96,
+      "maxResponseTimeMs": 60009.28,
+      "p95ResponseTimeMs": 7820.97,
+      "p99ResponseTimeMs": 0
+    },
+    {
+      "api": "conversation-theme-data",
+      "totalRequests": 4918,
+      "successfulRequests": 4659,
+      "failedRequests": 259,
+      "avgResponseTimeMs": 3311.33,
+      "minResponseTimeMs": 243.94,
+      "maxResponseTimeMs": 60009.27,
+      "p95ResponseTimeMs": 7884.09,
+      "p99ResponseTimeMs": 0
+    },
+    {
+      "api": "classification-kb-all",
+      "totalRequests": 4918,
+      "successfulRequests": 4660,
+      "failedRequests": 258,
+      "avgResponseTimeMs": 3324.39,
+      "minResponseTimeMs": 248.59,
+      "maxResponseTimeMs": 60009.07,
+      "p95ResponseTimeMs": 7829.51,
+      "p99ResponseTimeMs": 0
+    },
+    {
+      "api": "deflection-rate",
+      "totalRequests": 4918,
+      "successfulRequests": 4656,
+      "failedRequests": 262,
+      "avgResponseTimeMs": 3290.59,
+      "minResponseTimeMs": 246.91,
+      "maxResponseTimeMs": 60009.24,
+      "p95ResponseTimeMs": 7798.12,
+      "p99ResponseTimeMs": 0
+    },
+    {
+      "api": "csat-overview",
+      "totalRequests": 4918,
+      "successfulRequests": 4656,
+      "failedRequests": 262,
+      "avgResponseTimeMs": 3433.24,
+      "minResponseTimeMs": 254.32,
+      "maxResponseTimeMs": 60008.99,
+      "p95ResponseTimeMs": 8065.71,
+      "p99ResponseTimeMs": 0
+    },
+    {
+      "api": "average-handle-time",
+      "totalRequests": 4918,
+      "successfulRequests": 4662,
+      "failedRequests": 256,
+      "avgResponseTimeMs": 3256.44,
+      "minResponseTimeMs": 251.38,
+      "maxResponseTimeMs": 60009.1,
+      "p95ResponseTimeMs": 7703.09,
+      "p99ResponseTimeMs": 0
+    },
+    {
+      "api": "average-turn",
+      "totalRequests": 4918,
+      "successfulRequests": 4654,
+      "failedRequests": 264,
+      "avgResponseTimeMs": 3399.82,
+      "minResponseTimeMs": 252.91,
+      "maxResponseTimeMs": 60009.26,
+      "p95ResponseTimeMs": 8085.74,
+      "p99ResponseTimeMs": 0
+    },
+    {
+      "api": "no-data-banner-kpi",
+      "totalRequests": 4918,
+      "successfulRequests": 4452,
+      "failedRequests": 466,
+      "avgResponseTimeMs": 18660.98,
+      "minResponseTimeMs": 270.89,
+      "maxResponseTimeMs": 60008.74,
+      "p95ResponseTimeMs": 44553.94,
+      "p99ResponseTimeMs": 0
+    }
+  ]
+}

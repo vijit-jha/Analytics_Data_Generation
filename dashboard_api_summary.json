@@ -1,0 +1,24 @@
+{
+  "testSummary": {
+    "totalApis": 1,
+    "totalQueriesPerRequest": 13,
+    "totalDashboardLoads": 6382,
+    "successfulDashboardLoads": 6381,
+    "failedDashboardLoads": 1,
+    "totalRequests": 6382,
+    "totalSuccesses": 6381,
+    "totalFailures": 1
+  },
+  "apiResults": {
+    "api": "dashboard-query-batch",
+    "totalQueriesPerRequest": 13,
+    "totalRequests": 6382,
+    "successfulRequests": 6381,
+    "failedRequests": 1,
+    "avgResponseTimeMs": 14351.27,
+    "minResponseTimeMs": 321.55,
+    "maxResponseTimeMs": 15134.47,
+    "p95ResponseTimeMs": 14523.57,
+    "p99ResponseTimeMs": 0
+  }
+}
