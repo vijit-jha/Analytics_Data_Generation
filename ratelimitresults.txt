@@ -1,0 +1,33 @@
+
+================================================
+           K6 RATE LIMIT TEST SUMMARY
+================================================
+
+Environment             : Theme_Test_1
+API                     : MCP Query
+HTTP Method             : POST
+Target Request Rate     : 30 Requests/Minute
+Test Duration           : 5 Minutes
+Expected Response       : 88
+User ID                 : mcp-test-qz7mzqtzoyn
+
+Total Requests          : 150
+Successful Requests     : 74
+Failed Requests         : 76
+HTTP 429 Rate Limited   : 0
+
+PASS / FAIL
+------------------------------------------------
+Pass Rate               : 49.33%
+Fail Rate               : 50.67%
+Rate Limit Percentage   : 0.00%
+
+Response Time
+------------------------------------------------
+Average                 : 7522.58 ms
+Minimum                 : 5433.66 ms
+Maximum                 : 13215.49 ms
+
+Dropped Iterations      : 0
+
+================================================

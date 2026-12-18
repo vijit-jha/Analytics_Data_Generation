@@ -11,12 +11,20 @@ const URL = 'https://aistudio-qa.netomi.com/api/charts/query/';
 
 const HEADERS = {
     'accept': 'application/json, text/plain, */*',
-    'accept-language': 'en-IN,en-US;q=0.9,en;q=0.8',
+    'accept-language': 'en-IN,en-GB;q=0.9,en;q=0.8,en-US;q=0.7',
     'content-type': 'application/json',
-    'Cookie': 'access-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImE2MDE4MTYwLTZlMzMtMTFmMS05OWE1LWNmZGFlZTMyYmQ0NCIsImVtYWlsIjoidmlqaXRAbmV0b21pLmNvbSIsInR5cGUiOiJOT05fU0FMRVMiLCJmaXJzdF9uYW1lIjoidmlqaXQiLCJsYXN0X25hbWUiOiJKaGEiLCJleHAiOjE3OTcyNjEyODMsImlhdCI6MTc5NzI1NDA4M30.4723pGAOHTNqDgC-E3pxIAZxwpxnTOle0xHE2xQ9_TQ',
+    'Cookie': '_hjDonePolls=761880; _hjSessionUser_2633221=eyJpZCI6IjNjM2E0OTJjLTI0MWEtNTg4Zi1hODA5LTNjN2Y5YzAzZThhNyIsImNyZWF0ZWQiOjE3ODMzNDc3MDMxODcsImV4aXN0aW5nIjp0cnVlfQ==; net_userId=ac2ec3f4-ef16-4fdb-9df2-b7c159aa7ecc; _hjSessionUser_2635646=eyJpZCI6IjFmNTEwZjdmLWNlYjQtNTE1MS1hMGMxLTBhMDQ1ODVmNzhjYSIsImNyZWF0ZWQiOjE3ODM1OTYyNzI1MDQsImV4aXN0aW5nIjp0cnVlfQ==; _ga=GA1.1.1104150703.1784623022; _ga_ER15TD8LK8=GS2.1.s1784623022$o1$g0$t1784623024$j58$l0$h0; _dd_s_v2=aid=2af77c4a-2083-40e6-8c6b-6786416d4bc2&id=aba97556-e7ea-4608-bc9b-1da858f96ebd&created=1791258990794&expire=1791265783392&c=0; ajs_user_id=vijit@netomi.com; ajs_anonymous_id=703c19d5-5e14-4c8a-8728-03189b1205ff; net_calloutBubbleGreetingsTriggered=false; access-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImE2MDE4MTYwLTZlMzMtMTFmMS05OWE1LWNmZGFlZTMyYmQ0NCIsImVtYWlsIjoidmlqaXRAbmV0b21pLmNvbSIsInR5cGUiOiJOT05fU0FMRVMiLCJmaXJzdF9uYW1lIjoidmlqaXQiLCJsYXN0X25hbWUiOiJKaGEiLCJleHAiOjE3OTczMzY0MzIsImlhdCI6MTc5NzMyOTIzMn0.ny-ReCv4fpeCevN85ptcdL3eWFX0Sdy5xPOWiWInISk; net_conversationInitiated=false',
     'origin': 'https://aistudio-qa.netomi.com',
+    'priority': 'u=1, i',
     'referer': 'https://aistudio-qa.netomi.com/',
-    'x-bot-id': 'da5abee0-9ff9-4073-871d-32abca3559fc',
+    'sec-ch-ua': '"Microsoft Edge";v="159", "Not/A)Brand";v="8", "Chromium";v="159"',
+    'sec-ch-ua-mobile': '?0',
+    'sec-ch-ua-platform': '"macOS"',
+    'sec-fetch-dest': 'empty',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-site': 'same-origin',
+    'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0',
+    'x-bot-id': '007fe123-9823-4f4e-b523-ede5b1233178',
     'x-channel': 'NETOMI_WEB_WIDGET',
     'x-org-id': '1',
     'x-user-id': 'a6018160-6e33-11f1-99a5-cfdaee32bd44'
@@ -28,27 +36,27 @@ const HEADERS = {
 
 const COMMON = {
     timeRange: {
-        start: '2026-12-08T00:00:00.000Z',
-        end: '2026-12-14T23:59:59.999Z'
+        start: '2026-10-17T00:00:00.000Z',
+        end: '2026-12-15T23:59:59.999Z'
     },
     timeZone: 'Asia/Kolkata',
     env: 'SANDBOX',
+    loadTrends: false,
     unclassifiedSkillsIds: [
-        '851b10de-df26-440e-b8b6-f975fa18791f'
+        'e79e19cd-3938-496b-9dd1-91347e508fa6'
     ],
     selectedUnclassifiedSkillsIds: [],
     widgetFilters: [],
     botIds: [
-        'da5abee0-9ff9-4073-871d-32abca3559fc'
+        '007fe123-9823-4f4e-b523-ede5b1233178'
     ],
     envs: [],
     botRefIds: [],
-    useFilterForBotId: true,
-    currentDate: '2026-12-14',
+    useFilterForBotId: false,
+    currentDate: '2026-12-15',
     type: 'query',
-    newArchitecture: true,
     removeBusinessToggle: false,
-    botName: 'f7d130e7-f5c7-46ac-bad-fb1787f2d8c8',
+    botName: 'a21d4252-7396-4784-81f0-1d0bb4bba8e7',
     enableEngagedConversations: true
 };
 
@@ -58,36 +66,33 @@ const COMMON = {
 
 const QUERIES = [
 
-    { ...COMMON, id: 'classification-trends-summary' },
+    { ...COMMON, id: 'top-failing-tools', isAurora: true },
 
-    { ...COMMON, id: 'top-business-topic', isAurora: true },
+    { ...COMMON, id: 'playbook-count', isAurora: true, newArchitecture: true },
+
+    { ...COMMON, id: 'top-action-distribution', isAurora: true },
 
     { ...COMMON, id: 'historical-deflection-distribution_v2' },
 
-    { ...COMMON, id: 'deflection-details_v2' },
+    { ...COMMON, id: 'deflection-details_v2', newArchitecture: true },
 
-    { ...COMMON, id: 'topics-by-handoff', isAurora: true },
+    { ...COMMON, id: 'conversation-theme-distribution', isAurora: true, newArchitecture: true },
 
-    { ...COMMON, id: 'not-enabled-languages', isAurora: true },
+    { ...COMMON, id: 'conversation-theme-data', isAurora: true },
 
-    { ...COMMON, id: 'topics-driving-feedback' },
+    { ...COMMON, id: 'classification-kb-all' },
 
-    { ...COMMON, id: 'multi-va-total-conversations', loadTrends: true },
+    { ...COMMON, id: 'deflection-rate' },
 
-    { ...COMMON, id: 'multi-va-classification-kb-all', loadTrends: true },
-
-    { ...COMMON, id: 'multi-va-deflection-rate', loadTrends: true },
-
-    { ...COMMON, id: 'multi-va-csat-overview', loadTrends: true },
+    { ...COMMON, id: 'csat-overview' },
 
     {
         ...COMMON,
-        id: 'multi-va-average-handle-time',
-        loadTrends: true,
+        id: 'average-handle-time',
         useElasticSearch: true
     },
 
-    { ...COMMON, id: 'multi-va-average-turn', loadTrends: true }
+    { ...COMMON, id: 'average-turn' }
 
 ];
 
@@ -169,9 +174,6 @@ export default function () {
 
     if (validJson) {
 
-        // Print each query response separately.
-        // Supports common array response structures.
-
         let results = null;
 
         if (Array.isArray(responseBody.data)) {
@@ -195,8 +197,6 @@ export default function () {
             });
 
         } else {
-
-            // Print full response if API uses another structure.
 
             console.log('\nComplete API Response:');
             console.log(JSON.stringify(responseBody, null, 2));
